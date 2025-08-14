@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* 'text-xl font-bold mb-8 bg-gradient-to-r from-cyan-500 from- via-blue-500 bg-clip-text text-transparent' */
+
+
+.vaqt-s {
+    @apply text-6xl font-bold mb-8 text-white appearance-none
+}
